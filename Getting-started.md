@@ -1,5 +1,3 @@
-# Map Making
-
 As an experienced Farming Simulator player you've probably had ideas about how a map could be improved, or maybe even have a good idea for a brand new map.
 You also very likely have an endless amount of questions:
 * How do I get started?
