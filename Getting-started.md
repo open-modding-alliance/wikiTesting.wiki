@@ -16,9 +16,10 @@ Let's start with the core basics.
 
 ## Software
 
-### The absolute minimum
+### Text Editor
 You will need to have at least a text editor and Giants Editor. A couple examples of text editors are [`VS Code`](https://code.visualstudio.com/), [`Notepad++`](https://notepad-plus-plus.org/downloads/) and [`Sublime`](https://www.sublimetext.com/). I personally will use VS Code in all my examples, and share how I make the best out of the editor when map making for Farming Simulator.
 
+### Map Editor
 Giants Editor is found at [`Giants Developer Network`](https://gdn.giants-software.com/). You are  required  to create an account to login. This is separate from your Giants forum account.
 
 ### 3D modeling
