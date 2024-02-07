@@ -31,3 +31,6 @@ One big advantage of using Blender is Giants have made a plugin to export to the
 
 The plugin can  be found at the `Giants Developer Network`.
 
+## Tutorials
+You will find some tutorials on the `Giants Developer Network` pages, but nothing that focues explicitly on map making.
+Take a look at [this  playlist](https://www.youtube.com/watch?v=f75xI29TT9I&list=PLsWriUzuQoIuL7jkSCRGft57y2Qg14Ltx) of tutorials from Bauer Brown for starters.
